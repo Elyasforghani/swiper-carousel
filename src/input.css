@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+/* Swiper Pagination Dot Customization */
+.swiper-pagination-bullet {
+  background: #64748b;
+  opacity: 0.5;
+  transition: all 0.3s;
+}
+
+.swiper-pagination-bullet-active {
+  background: #6366f1;
+  opacity: 1;
+  width: 24px;
+  border-radius: 9999px;
+}
